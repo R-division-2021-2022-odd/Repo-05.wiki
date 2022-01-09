@@ -5,7 +5,7 @@
 [Click on this to watch the video through which you can buid the model easily (referance 1) ](https://youtu.be/FAULRAHBKew)
 
 ## 2. Technical important parts required :
- |SI no|name of parts|function of that part|images|cost's|
+ |SI no|Name of parts|Function of that part|Images|Cost's|
  |-----|-------------|---------------------|------|------|
  |1|servo motors| for the box coming out and in |![servo motor reference 3 ](https://www.damencnc.com/userdata/artikelen/ac-servo-motor-400w-ecma-c20604rs-813001-en-G.jpg)|max 300rs|
  |2|arduino|for storing programs|![Arduino reference 4 ](https://m.media-amazon.com/images/I/71z22cRPeeL._AC_SL1000_.jpg)|800rs|
