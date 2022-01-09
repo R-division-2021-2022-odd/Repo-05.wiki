@@ -1,6 +1,6 @@
 # _**NEED STATEMENT: "AUTOMATIC DRILLBIT DESPENSER FOR TINKERING LAB"**_
- **There are more than 1300 students who come and ask for drill bit of different size , which makes it difficult for the incharge to provide them .**
- **so we are team 5 , we are going to construct a automatic drill bit dispenser for the collage .**
+ **Providing a drill beats to large number of students in one go gets our Thinkering lab staff exhausted .**
+ **so we there to help them out , by constructing a automatic drill bit dispenser for the collage .**
 ## 1. **Physical model** : 
 [Click on this to watch the video through which you can buid the model easily (referance 1) ](https://youtu.be/FAULRAHBKew)
 
