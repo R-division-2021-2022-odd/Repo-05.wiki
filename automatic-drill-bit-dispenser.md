@@ -16,7 +16,9 @@
 
 The cabinet will be looking like this.
  we will fix servo motors inside , and buttons will be on the top .
- if we press 3mm button , the servo motors will rotate forward ,3mm drill bit will open and after 8 seconds the servo motor will rotate backwards the drawer will close .
+ if we press 3mm button , the servo motors will rotate forward ,3mm drill bit will open and after 8 seconds the servo motor will rotate backwards the drawer will close . like this we will make drawers for all . The problem here is we need  servo motors for each drawer . 
+As I have see in internet these drill bit dispenser to too much expensive , so in cheep price we can make a automatic drill bit dispenser for our tinkering lab . 
+
 
 
  reference of youtube video [1]
