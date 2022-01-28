@@ -36,7 +36,7 @@ Automatic drill bit dispenser for our thinkering lab
 |8|Wall mounted|
 
 ## Problem definition Version 1.1
-Build a automatic drill bit dispenser machine which is made up of acrylic sheet which should be small enough to be moved easily & floor devised .The machine should be aesthetically pleasing & user friendly .  The machine should also posses child safty feature.
+_Build a automatic drill bit dispenser machine which is made up of acrylic sheet which should be small enough to be moved easily & floor devised .The machine should be aesthetically pleasing & user friendly .  The machine should also posses child safty feature._
 
 ### FUNCTION:
 |s.no|Function|
