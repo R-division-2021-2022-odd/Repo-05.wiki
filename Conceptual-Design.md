@@ -1,3 +1,7 @@
+## Function tree
+![](https://lh3.googleusercontent.com/w02d-clIeVcIvo6z5Zmj4Ec26P3kr4GcpacAN-ymVUOiatAvqTG3zI3jIYnUeo0eir9dWcH7cCmcCUPbRVMQyRpXlXmMItTVQV7lg0MRq7NOSr4Ejb8M-r_Qs21dKUCoVG8i3pET2XYZ2DHuQf2ju-PePtMZDFD0DLIYOHfDBuShghl51qd-KWjSA4Pb5Yes182EIg0b00SnsJ_dGyH149BpaG5GJIZ3eOjQ3lobewSu7ZBYAbJh8EuuYV4swOybpeEaIvsFH8Zgw8Qg_KrWvFeWrhEdkBPsg-eFTNVG0J6lB7WhatA5j8CWDCwzv5zDUNHLPaKwSnzasYM7vAkgTos39YpAgJOyQ1P_u5wFRypwalFfcef5H3qFvCHKchV72Oe1t6_yHwIE-FMNsCUomUDwYVEMxxAaw2ODuWn_b0gTqaWUGJKydKkkRlGzPmLumd9orFoWS-UIMSOj7vB9XaddE7e1hmGMRMvuATz5PUjigTsGrZ2i-MH1HH--B47LS46rK4NQZHokaIkzlYqgwRYjwQl3wgYktOyu3BvFT0F7Or_-gPRbzYMQtmtWof46tAn7E9BRGJkgVkdpT9aMofUzHDFYmdGY2XUg8ccOdX6_fQ0Ajgu6gBR7t9HLNT-x3NetInMthJFpbZasRBt7uvAcyWcwnSvBzl-PdLABc0ao_SqmZm2AnpbFE1s2i9b1IpF5mVigW23Qe_8zBVoRvmns=w1088-h465-no?authuser=0)
+
+
 ## Morphological chart
 |Serial no.| Subfunctions| Means1| Means2 | Means3 | Means4 |
 |----------|-------------|-------|--------|--------|--------|
@@ -7,10 +11,6 @@
 |4|Security alert| speaker|LED|LCD|Buzzer|
 |5|User input|ID scan|button|touch|Voice command|
 |6|Data processing| Arduino board| Nanode| Node| MCU|TEENSY|\
-
-## Function tree 
-![](https://lh3.googleusercontent.com/Md6cB_2uC4XnUkBokUYiFLTJO0tkMzfOgRE3LdcTan-_YMC3Et4NX1rYBT_5kZFTYNST3qZ3wdJznSzCFnLfneYdNCnsmsujAW_kNRfZDp_GyFtfxwwfLy_ZlA0n64rxGhw45YnFoyx0lHfKpHyI4ognTPxBXDugqzNCz98gC9IYmDeg_gDobnf2Ss3z3gA1AUfzGTsE2kcto01O9zU9aZOT_oKC3aywHQ17zdhJM-b2LxxSa6eh8vqBot6kGd5j9YsKjZAulcWvxJQOEekmqdzeZ62wT8vqLEeoTNKKeSNd1pxevlSbvyOqwmESu5ChQQhzDKiBG3vIADvE-6h1TGgovqDCNVQ8ZrTA3ra32G_8Fo27XvWOnXgnPnlPg0sc_OWXze1Vc6OMFZKtdsv_tAuD5y8yDY-5eF6tRICmzd4LuYOxE3WInSd8d_dpYg_BjLNdFFl8uzekP-EgdnQodwRoNAF55USETU4xlGLNTQOFa7buKckfdYYFgLRXFJVnFNqKO19StqN_hq1dNRc9NhP30Qm8ca701FiucLA4gHarcyty0cLnqYPMmzOb9vadtFZxB1fPSjJ6AcKHz4bmKbqnpWNLqwhFciuHTpa48UBRZ4rXB3B75z8J5W7R-ojxcffPjpUKDfihxGwX40TKk69jU1oace59eqBc4TAqeQnm2m2lYqYJUxVfH7ms0OAe62_GhdLZsAuYon1D6PVAdldR=w1092-h492-no?authuser=0)
-
 
 ### Design 1
 
@@ -27,8 +27,7 @@
 
 
 ## Concept 4
-![](https://lh3.googleusercontent.com/XYMF3FmIgKaZzwgMC-Ybw7CF18v5HCgW7XCE3FDUw5LW34JiAiDSzZggb0VReycbZ8IYv9rPlnUFQHptEx0ALz8edll0GsDfsA56iJsy6ArI8KajnL9p30II6iyJP0lnyzsJ5qzwGkj_R_Ibl4nPRRG7YQFCOF6Jf0UFa-XZewOnq_3w-ZSCZSl6Flmn_NwmOCDla0SPzYVJEhZme2H8mxdFQ8MzPVs74C4HLZ6b47bGZRAIUJu7f0bWlEEqyOsu3HkCR3RJ2_pszt8cws7jYALI47nf_vct-Sa2btDh8157xPHUiL1l1Q4U-roEQecqxn0eKurWdiBS6h9vdWNhijoLNOiT2UmHxHnJGFau30Q_He7CHdFHpmYlquThIW5dGFbXoUQjTSa53nz6Q3Y8evLsmrR9GdTNtQ2SLVMPveyBDxONuqo4VFgAUygp_Ccq5Ji7VaTx8sNEoUuKfwpCed5FGSzR0KhJpJs6qCrwyq2Uvrst7D1J04ZWGsy_3pR9O6ka_pV3Om2GLlrsHxWlXtKtJWkpZM0Hernq6oLw-Uq4tmpRPAhqqsvgHIGc_ysLlsmX2SRTh4RJh3tovRBSmtPg9Pb1fYqWouQW--YLZjCcuR2LFGlaWMhVkWhX0KcjfK62TLOCcwBgck2qiWrJKPfgFw0OhWIqxyJR_xxfyV_3Uwcqya4n0XkzhpbRgKP5TEwDOhbRDnlS9-26tLn6X9wx=w678-h903-no?authuser=0)
-
+![](https://lh3.googleusercontent.com/xp52vXqlT5O8aTCb2zTWYyg5TRRbSPO8_qPn5YnUKZibPIEpCUL090pNC07FJjFrUfnP63q5m8x0e2KpFRgQve6J_ljLFsolXuu4emlsKe9FnOs4utVgsWyo10F_q5IpjBRHOEwuWHzV8dmVUc9-Cge6y2gyxaWfk_25O7qfnr7vXMm6mpiparN4FhlMVn77bcdPR6jC2GOcGJnp7_cPFavvCBke_hirgXNOsmKR_FpZS09N61NKO_pD2i2a89Ivucwkuw1h1wtbkrcL2qcrB7Zoe5NdyZqeva88DY0RWCwImJO8dtLLLhHKRL5T8Pr-IypW0Fxi2B6L8gRjoeF1rxsrQLMMg0p2QRVeDFGh4_gbSknxVU8vObC_WzUwMwnT7a8jROpoRFAhYgoE_xXrja0cLA6gxCdE1tOfjDpFmqu-Az0aTSreK67wZsE5R0fncYSH7oLDn5blL-kWfta9yPKs-Th95zTNJZgpMdsNHqvtrc3QRpKJWIWq9OT2BLMsqLL8ZTdVFbM38V9O3AZOjcm-vi-29tieEiHVJNYdnRmMm6dbkc_A9bT0MI8BJRoXiibV3zWp9ZwnTQJrLIeJUclf0t_xcglnJszv7UDiYjyFUpgLO7k4GdrnY8o6Pk6dLHTT7G3SUrQpUB8kb0z8Jke0K1Zm2gJ4d782M9TWjNiZhaHLK2wXE9T8xvwiA1WtGDqD8RJkOy6osOJd4wvS_NP6=w1197-h950-no?authuser=0)
 ### Pugh chart
 |Design Objectives| weight | Design 1 | Design 2 | Design 3| Design 4 |
 |-----------------|--------|----------|----------|---------|----------|
