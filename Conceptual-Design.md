@@ -1,3 +1,14 @@
+## Morphological chart
+|Serial no.| Subfunctions| Means1| Means2 | Means3 | Means4 |
+|----------|-------------|-------|--------|--------|--------|
+|1|Data Scanning|Iris scanner|QR scanner | Barcode scanner|finger print scanner|
+|2|Indicators|LCD | PCR| LED| Speaker|
+|3|Sensors| proximity sensor|Infrared sensor|Ultra sonic sensor|photoelectric sensor|
+|4|Security alert| speaker|LED|LCD|Buzzer|
+|5|User input|ID scan|button|touch|Voice command|
+|6|Data processing| Arduino board| Nanode| Node| MCU|TEENSY|
+
+
 ### Design 1
 
 ## Concept 1
