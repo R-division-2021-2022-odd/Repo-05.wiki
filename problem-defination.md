@@ -62,3 +62,8 @@ The machine should be aesthetically pleasing & user friendly .  The machine shou
 
 ## Problem definition Version 1.3
 Build a automatic drill bit dispenser machine which should not cost more than 5000rupees. The machine should hold 5-6 drill bits of size 3mm , 4mm , 5mm & weight should not exceed 10kg.
+
+ ## PROBLEM DEFINATION
+Build a automatic drill bit dispenser machine which is made of acrylic sheet which should be small enough to be moved easily & floor devised .The machine should be aesthetically pleasing & user friendly . It should  posses child safty feature . It should be aesthetically pleasing & user friendly .  It should also posses child safty feature. It should not cost more than 5000rupees. It should hold 5-6 drill bits of size 3mm , 4mm , 5mm & weight should not exceed 10kg.
+
+
