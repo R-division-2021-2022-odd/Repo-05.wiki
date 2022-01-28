@@ -6,7 +6,10 @@
 |3|Sensors| proximity sensor|Infrared sensor|Ultra sonic sensor|photoelectric sensor|
 |4|Security alert| speaker|LED|LCD|Buzzer|
 |5|User input|ID scan|button|touch|Voice command|
-|6|Data processing| Arduino board| Nanode| Node| MCU|TEENSY|
+|6|Data processing| Arduino board| Nanode| Node| MCU|TEENSY|\
+
+## Function tree 
+![](https://lh3.googleusercontent.com/Md6cB_2uC4XnUkBokUYiFLTJO0tkMzfOgRE3LdcTan-_YMC3Et4NX1rYBT_5kZFTYNST3qZ3wdJznSzCFnLfneYdNCnsmsujAW_kNRfZDp_GyFtfxwwfLy_ZlA0n64rxGhw45YnFoyx0lHfKpHyI4ognTPxBXDugqzNCz98gC9IYmDeg_gDobnf2Ss3z3gA1AUfzGTsE2kcto01O9zU9aZOT_oKC3aywHQ17zdhJM-b2LxxSa6eh8vqBot6kGd5j9YsKjZAulcWvxJQOEekmqdzeZ62wT8vqLEeoTNKKeSNd1pxevlSbvyOqwmESu5ChQQhzDKiBG3vIADvE-6h1TGgovqDCNVQ8ZrTA3ra32G_8Fo27XvWOnXgnPnlPg0sc_OWXze1Vc6OMFZKtdsv_tAuD5y8yDY-5eF6tRICmzd4LuYOxE3WInSd8d_dpYg_BjLNdFFl8uzekP-EgdnQodwRoNAF55USETU4xlGLNTQOFa7buKckfdYYFgLRXFJVnFNqKO19StqN_hq1dNRc9NhP30Qm8ca701FiucLA4gHarcyty0cLnqYPMmzOb9vadtFZxB1fPSjJ6AcKHz4bmKbqnpWNLqwhFciuHTpa48UBRZ4rXB3B75z8J5W7R-ojxcffPjpUKDfihxGwX40TKk69jU1oace59eqBc4TAqeQnm2m2lYqYJUxVfH7ms0OAe62_GhdLZsAuYon1D6PVAdldR=w1092-h492-no?authuser=0)
 
 
 ### Design 1
