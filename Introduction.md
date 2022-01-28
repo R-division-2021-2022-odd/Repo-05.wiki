@@ -19,7 +19,7 @@ A drill bit dispenser includes a storage area which has a bottom opening through
 
 ![](https://lh3.googleusercontent.com/TcMJXVOXuOB2vwMmZL5w0NKYF8ZA-hpEoLKB-U-LT91OR-3NbeCRKi91L-5BixOz3uAevdeWm0Cq9krC7vhvXQW__tUJzDXt_zczw3IBriAIHDf1hTtrbHWw7eQ_kJ5v8G6rV1yAiE9PEpooJaLAVQ_K02cmtihYWRJkiPlwLBot7MhuVR9O3914K25-x7Y0VrjK9pUde2FM4DRF4r3tHhwOspLwQmpTZzc9fcw5rZDDI6LgcVGuBGVicxTp7QCNKH9ePe3uAo6dIgkZXxXgjOeo0y4sFw_IknISG7kayI3eCitVP7ERPeAM30OieHNB3YG3l0Idk_WS9_fttUbkPKZThNmJZh5bI0FNvb6g9tphcTQB4Y5PMysv9YeB9PSND5wrTqDPGwmtjHOnRMp-iHUzn8Z6ovHiUig4MlUG34cCxw9wE1fni5I9WXmC8oRnI3jAhl__6x0vTaFXIO7zxY9SRl-qMZZFod7FzVo7QzoSCw1pGtiu2XerfD8TPSw3lMPbs50XB4oOxAxGCTMwVzJyGA8wzFngIAT3YM_o0N_gfnTL3xcaRKPeUCxS05VH6_pZ3Q9ptuyvet7xW8hL-Zjrujh3msD8S1g4nHrOWCqc-tUwOzD9aI6z7nqbtc8TXBHTepXcHwiBpZZhrPazhTT1ZeeiIFLy3n-LVWINoIFtPRd6YLiSEL3LoHtq64p0Ful4cS_g1oDXAIL170l2nWu5=w1129-h903-no?authuser=0)
 
-### Components required :
+### Major Components required :
  |SI no|name of parts|function of that part|images|cost's|
  |-----|-------------|---------------------|------|------|
  |1|servo motors| for the box coming out and in |![servo motor reference 3 ](https://www.damencnc.com/userdata/artikelen/ac-servo-motor-400w-ecma-c20604rs-813001-en-G.jpg)|max 300rs|
