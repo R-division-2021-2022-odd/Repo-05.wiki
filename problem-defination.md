@@ -52,7 +52,7 @@ Build a automatic drill bit dispenser machine which is made up of acrylic sheet 
 ## Problem definition Version 1.2
 The machine should be aesthetically pleasing & user friendly .  The machine should also posses child safty feature.
 
-Constraint :
+### Constraint :
 |sl.no|Constraint|
 |-----|----------|
 |1| budget is 5000|
