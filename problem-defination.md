@@ -23,4 +23,39 @@ Automatic drill bit dispenser for our thinkering lab
 |18|Should the machine  keep the count of no. of drill bits ?|yes|f|
 |19|data processing of the students|yes|f|
 
+### OBJECTIVE:
+|S.no|Objective|
+|----|---------|
+|1|Compact|
+|2|Portable|
+|3|Automatic|
+|4|User friendly|
+|5|Acrylic Material|
+|6|Aesthetic|
+|7|Child safety|
+|8|Wall mounted|
 
+## Problem definition Version 1.1
+Build a automatic drill bit dispenser machine which is made up of acrylic sheet which should be small enough to be moved easily & floor devised .The machine should be aesthetically pleasing & user friendly .  The machine should also posses child safty feature.
+
+### FUNCTION:
+|s.no|Function|
+|----|--------|
+|1|Digital display|
+|2|Lock system|
+|3|System alert|
+|4|ID scanner|
+|5|Dispense 1 drill at a time.|
+|6|Keep count of drill bits|
+|7|Data processing|
+
+The machine should be aesthetically pleasing & user friendly .  The machine should also posses child safty feature.
+
+Constraint :
+|sl.no|Constraint|
+|1| budget is 5000|
+|2|It should hold 5-6 drill bits|
+|3|Dimesnion of machine 3*4*5|
+|4|Weight should be 10kg|
+
+Build a automatic drill bit dispenser machine which should not cost more than 5000rupees. 
