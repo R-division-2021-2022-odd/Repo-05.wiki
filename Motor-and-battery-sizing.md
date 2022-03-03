@@ -30,15 +30,15 @@ D= Diameter
 
  F = mg
  Mass of the rotating plate = 50gm=0.05Kg
-Diameter of the disc = 100mm=0.1m
-force = 0.05x9.81=0.491N
-Torque= FD/2= 0.491x0.1= 0.0491Nm
-Safety factor= 1.5
-Final Torque = 1.5 x 0.0491 = 0.07365Nm
-as we know ; 1 Nm = 10.1971kg - cm
-Therefore,
-Torque in Kg-cm= 10.1971 x 0.07365 = 0.751 Kg-cm
-Now, by looking at the table we'll need a motor of 150 Rpm 
+ Diameter of the disc = 100mm=0.1m
+ force = 0.05x9.81=0.491N
+ Torque= FD/2= 0.491x0.1= 0.0491Nm
+ Safety factor= 1.5
+ Final Torque = 1.5 x 0.0491 = 0.07365Nm
+ as we know ; 1 Nm = 10.1971kg - cm
+ Therefore,
+ Torque in Kg-cm= 10.1971 x 0.07365 = 0.751 Kg-cm
+ Now, by looking at the table we'll need a motor of 150 Rpm 
 
 
 
