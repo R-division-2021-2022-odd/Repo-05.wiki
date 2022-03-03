@@ -51,7 +51,7 @@ Torque in Kg-cm= 10.1971 x 0.07365 = 0.751 Kg-cm
 
 
 
-##2). Adapter sizing
+## 2). Adapter sizing
 | Sl No. | Components | Quantity | Operating voltage | Current consumed |
 |--------|------------|----------|-------------------|------------------|
 |1| Stepper Motor |3| 12V |3x400=1200mA|
