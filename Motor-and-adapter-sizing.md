@@ -1,5 +1,5 @@
  ## 1.) MOTOR SIZING :- 
-We will be using only one DC motor in Subsystem 2 for crushing.
+
 ## REQUIRED FORMULAE :- 
 ### T = M x A x D /2
 where;
