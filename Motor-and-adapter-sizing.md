@@ -47,7 +47,7 @@ as we know ; 1 Nm = 10.1971kg - cm
  
 Torque in Kg-cm= 10.1971 x 0.07365 = 0.751 Kg-cm
 
- Now, by looking at the table we'll need a motor of 150 Rpm 
+ Now, by looking at the table we'll need a 4.2 kg-cm nema stepper motor 
 
 
 
